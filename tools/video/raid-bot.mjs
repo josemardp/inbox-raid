@@ -23,7 +23,7 @@ const URL_ = arg('url', 'https://josemardp.github.io/inbox-raid/?rec');
 const PLAN = arg('plan') ? JSON.parse(fs.readFileSync(arg('plan'), 'utf8')) : { boss: {}, horde: {} };
 const PROFILE = arg('profile') || fs.mkdtempSync(path.join(os.tmpdir(), 'raid-bot-'));
 const PRIVACY = MODE === 'gmail' || flag('privacy');
-const ACCOUNT = arg('account', 'josemardp@gmail.com');
+const ACCOUNT = arg('account', 'demo@example.com');
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'frames'), { recursive: true });

@@ -44,7 +44,7 @@
 ## Google Cloud (configurado em 05/10 antes do kickoff, sem código)
 - Projeto: `inbox-raid-510712` (conta josemardp). Gmail API ativada.
 - Tela de permissão: "Inbox Raid", público Externo, status Testando.
-- Testadores: josemardp@gmail.com, lojadares@gmail.com.
+- Testadores: <email-titular>@example.com, <email-loja>@example.com.
 - Cliente OAuth "Inbox Raid Web" (público, vai no código):
   `653389391490-ilem4mi1lhkd76ta36ct5i8sob5bbuld.apps.googleusercontent.com`
 - Origens autorizadas: `https://josemardp.github.io` e `http://localhost:5173`.
